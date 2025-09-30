@@ -1,0 +1,10 @@
+#
+# Server configuration file.
+#
+
+# Run in headless mode (no graphics window or input).
+headless:true,
+
+# Enable networking.
+networking:true,
+
